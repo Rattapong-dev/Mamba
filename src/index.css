@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lakers-purple: #552583;
+  --color-lakers-gold: #FDB927;
+  --color-mamba-black: #000000;
+  --color-mamba-dark: #121212;
+  --color-mamba-gray: #1E1E1E;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-mamba-black text-white antialiased;
+  }
+}
+
+.mamba-gradient {
+  background: linear-gradient(135deg, #552583 0%, #FDB927 100%);
+}
+
+.mamba-text-gradient {
+  @apply bg-clip-text text-transparent;
+  background-image: linear-gradient(to right, #FDB927, #FFFFFF);
+}
+
+.cinematic-overlay {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.9) 100%);
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
